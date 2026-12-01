@@ -6,9 +6,9 @@ edition = "2024"
 [dependencies]
 itertools = "0.12"
 
-# [[bin]]
-# name = "day1"
-# path = "day1/main.rs"
+[[bin]]
+name = "day1"
+path = "day1/main.rs"
 
 # [[bin]]
 # name = "day2"
