@@ -22,9 +22,9 @@ path = "day3/main.rs"
 name = "day4"
 path = "day4/main.rs"
 
-# [[bin]]
-# name = "day5"
-# path = "day5/main.rs"
+[[bin]]
+name = "day5"
+path = "day5/main.rs"
 
 # [[bin]]
 # name = "day6"
