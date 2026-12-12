@@ -5,6 +5,7 @@ edition = "2024"
 
 [dependencies]
 itertools = "0.12"
+varisat = "0.2.2"
 
 [[bin]]
 name = "day1"
@@ -38,9 +39,9 @@ path = "day7/main.rs"
 name = "day8"
 path = "day8/main.rs"
 
-# [[bin]]
-# name = "day9"
-# path = "day9/main.rs"
+[[bin]]
+name = "day9"
+path = "day9/main.rs"
 
 # [[bin]]
 # name = "day10"
